@@ -1,0 +1,24 @@
+=== Lean 4.35.0 (-DwarningAsError=true) ===
+'HorizonSpin.curvatureDominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonSpin.zeroBoostSpin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonSpin.spatialBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonSpin.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonSpin.curvatureNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonSpin.curvatureBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonSpin.gradientBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonSpin.positiveMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonSpin.distinctHessian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonSpin.weightedDivergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonSpin.polarStrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonSpin.dyadicArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonSpin.areaNumeral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonSpin.stripMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonSpin.spinNumeral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HorizonSpin.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python Offline Verifier (python3 -I -B verify_pc12660.py) ===
+PASS exact polynomial, Hessian, strip and 49 interval bounds
+PASS 8*pi*J >= 16384*pi > 196*pi >= A
+PASS 2048 rational surface tests (1028 in polar strip)
+PASS 18 four-dimensional metric jets on t=0
+PASS 5 negative controls
